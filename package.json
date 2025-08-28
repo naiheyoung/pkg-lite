@@ -22,7 +22,7 @@
     }
   },
   "bin": {
-    "hello": "bin/hello.js"
+    "hello": "bin/cli.js"
   },
   "scripts": {
     "clean": "rimraf dist",
