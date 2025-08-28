@@ -1,6 +1,6 @@
 {
   "name": "@naiheyoung/tsbuild-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packageManager": "pnpm@10.13.1",
   "description": "A TypeScript library template with CJS + ESM + CLI support",
   "homepage": "https://github.com/naiheyoung/tsbuild-lite#readme",
