@@ -6,5 +6,6 @@ export default defineConfig({
   dts: true,
   outDir: 'dist',
   splitting: false,
-  clean: true
+  clean: true,
+  publicDir: true
 })

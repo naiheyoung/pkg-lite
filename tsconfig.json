@@ -11,8 +11,7 @@
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "lib": ["dom", "esnext"],
-    "allowJs": true,
-    "sourceMap": true
+    "allowJs": true
   },
   "include": ["src", "bin"],
   "exclude": ["node_modules", "dist"]

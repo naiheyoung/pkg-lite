@@ -9,3 +9,4 @@ hello <name> # hello people
 hello --help
 ```
 
+> If you want to package static resources, please put them in the `public` folder.
