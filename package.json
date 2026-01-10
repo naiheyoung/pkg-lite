@@ -22,7 +22,7 @@
     }
   },
   "bin": {
-    "hello": "./bin/cli.js"
+    "hello": "bin/cli.js"
   },
   "scripts": {
     "test": "vitest",
