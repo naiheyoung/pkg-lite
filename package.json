@@ -1,7 +1,7 @@
 {
   "name": "@naiheyoung/pkg-lite",
   "version": "1.0.0",
-  "packageManager": "pnpm@10.20.0",
+  "packageManager": "pnpm@10.28.0",
   "description": "A TypeScript library template with CJS + ESM + CLI support",
   "homepage": "https://github.com/naiheyoung/pkg-lite#readme",
   "author": "Naihe",
@@ -26,10 +26,10 @@
   },
   "scripts": {
     "test": "vitest",
-    "prebuild": "pnpm run format",
+    "prebuild": "pnpm format",
     "build": "tsdown && node scripts/copy.ts",
     "format": "prettier --write src/",
-    "prepublishOnly": "pnpm build && pnpm version patch"
+    "prepublishOnly": "pnpm build"
   },
   "keywords": [
     "pkg-lite",
@@ -45,18 +45,17 @@
   ],
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^24.10.0",
+    "@types/node": "^25.0.5",
     "cac": "^6.7.14",
     "chalk": "^5.6.2",
     "fs-extra": "^11.3.3",
     "ora": "^9.0.0",
     "prettier": "^3.7.4",
-    "tsdown": "0.19.0-beta.5",
+    "tsdown": "0.19.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.16"
   },
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   }
 }
